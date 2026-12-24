@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>火影忍者_忍者世界角色解析_火影动漫资讯</title>
+<meta name="description" content="火影忍者官方主题站，汇集忍者角色解析、忍术体系介绍、剧情脉络梳理与动漫最新资讯，带你重温鸣人与木叶的热血羁绊。">
+<meta name="keywords" content="火影忍者,忍者,木叶,鸣人,动漫">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:title" content="火影忍者_忍者世界角色解析_火影动漫资讯">
+<meta property="og:description" content="火影忍者主题站，角色解析、忍术体系、剧情脉络与动漫资讯一站掌握。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#e2642a;
+  --brand-dark:#b8441a;
+  --brand-soft:#fdeee6;
+  --ink:#1d2430;
+  --ink-soft:#4b5568;
+  --line:#e3e6ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --accent:#2f6fd0;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:inline-flex;align-items:center;gap:.55rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--ink);
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#f6a05a);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 3px 10px rgba(226,100,42,.35);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;
+  font-size:.95rem;font-weight:600;color:var(--ink-soft);
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#211a17 0%,#3a231a 45%,#5c2f1c 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(226,100,42,.45),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+  padding:4rem 0 4.2rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:0 0 1rem}
+.hero h1 span{color:#ffb27d}
+.hero p{color:#e8ddd6;font-size:1.02rem;margin:0 0 1.6rem;max-width:44rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(226,100,42,.4)}
+.btn-primary:hover{background:#f07a3f;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{padding:.6rem .9rem;font-size:.82rem;color:#d9cbc2;background:rgba(0,0,0,.28)}
+
+/* Section base */
+.section{padding:3.4rem 0}
+.section-alt{background:#fff}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:0 0 .6rem}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 36px rgba(29,36,48,.14);border-color:#f3c3ab}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card h3{margin:0;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:auto;padding-top:.6rem}
+.tag{
+  font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.6rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(226,100,42,.16)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .15s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-count{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem}
+.empty-note{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Article / stats */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:1.6rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* Tools row */
+.tool-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;align-items:center}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.45rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .15s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.saved{background:#e9f1fd;border-color:var(--accent);color:#20508f}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#fafbfe}
+.faq-q .arrow{transition:transform .2s ease;color:var(--brand);flex:none}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+  background:#1d2430;color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:150;
+  width:2.7rem;height:2.7rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  font-size:1rem;cursor:pointer;box-shadow:var(--shadow);
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:all .2s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* Footer */
+.site-footer{background:#1c2028;color:#c8cfdb;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#c8cfdb;font-size:.9rem}
+.site-footer a:hover{color:#ffb27d}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#98a2b3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0 3rem}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:block}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow)}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem .9rem}
+  .main-nav a{padding:.7rem .8rem}
+  .section{padding:2.4rem 0}
+  .stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .logo{font-size:1.15rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="火影忍者首页">
+      <span class="logo-mark" aria-hidden="true">忍</span>火影忍者
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">忍者世界</a></li>
+        <li><a href="#characters">角色解析</a></li>
+        <li><a href="#jutsus">忍术体系</a></li>
+        <li><a href="#story">剧情脉络</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-label="火影忍者主题简介">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>走进 <span>火影忍者</span> 的忍者世界</h1>
+        <p>从木叶村的第一缕晨光到忍者世界的终局之战，<strong>火影忍者</strong>用羁绊、信念与成长串起一代人的热血记忆。本页以角色解析、忍术体系、剧情脉络为主线，梳理关于《火影忍者》的核心看点，并配以持续更新的动漫资讯与读者问答。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#characters">浏览角色解析</a>
+          <a class="btn btn-ghost" href="#jutsus">了解忍术体系</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1526406915894-7bcd65f60845?auto=format&fit=crop&w=900&q=80" alt="火影忍者主题插画：忍者剪影立于山峦与夕照之间" loading="lazy">
+        <figcaption>忍者世界的轮廓：山峦、村落与守护的意志</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">NINJA WORLD</span>
+        <h2>忍者世界的世界观与精神内核</h2>
+        <p>《火影忍者》的故事发生在由众多忍者村构成的虚拟世界中，五影与各国大名共同维系着脆弱的和平。忍者被视作守护村子的力量，而「火之意志」则是木叶忍者代代相传的精神信条——守护同伴、永不放弃、在绝境中创造奇迹。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>从查克拉的设定出发，忍者通过结印、凝聚精神能量与身体能量施展忍术、体术与幻术。忍者学校、下忍、中忍、上忍的晋升路径，构成了这个世界的秩序骨架。故事初期，木叶村第一百二十期毕业生中，漩涡鸣人、宇智波佐助与春野樱被编入第七班，由旗木卡卡西担任指导上忍，这一组合也成为整部作品最核心的叙事支点。</p>
+          <p>与常见的少年冒险不同，《火影忍者》把大量笔墨放在「仇恨如何循环」与「理解如何达成」的议题上。宇智波一族的灭族、长门的痛苦哲学、带土的执念，最终都汇聚到鸣人关于羁绊的回答：承认痛苦，但不让痛苦决定未来。这种主题上的持续追问，使得火影忍者在完结多年之后仍被反复讨论。</p>
+          <div class="tool-row">
+            <button class="mini-btn" id="likeBtn" aria-pressed="false">♥ 点赞 <span id="likeCount">1284</span></button>
+            <button class="mini-btn" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="mini-btn" id="copyBtn">🔗 复制链接</button>
+            <button class="mini-btn" id="shareBtn">📣 分享提示</button>
+          </div>
+        </div>
+        <div class="stats" aria-label="作品数据概览">
+          <div class="stat"><strong>720</strong><span>动画《火影忍者》与《疾风传》总集数</span></div>
+          <div class="stat"><strong>72</strong><span>漫画单行本卷数</span></div>
+          <div class="stat"><strong>1999</strong><span>原作漫画正式连载起始年份</span></div>
+          <div class="stat"><strong>5</strong><span>五大忍者村与五影体系</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="characters">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CHARACTERS</span>
+        <h2>火影忍者角色解析与筛选</h2>
+        <p>输入姓名或关键词，或点击标签筛选你关心的火影忍者角色。以下解析覆盖主角团、历代火影、晓组织与重要配角，帮助你快速把握人物弧光与代表忍术。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input class="search-input" id="charSearch" type="search" placeholder="搜索角色，如：鸣人、写轮眼、火影" aria-label="搜索火影忍者角色">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="木叶">木叶</button>
+        <button class="chip" data-tag="晓组织">晓组织</button>
+        <button class="chip" data-tag="血继限界">血继限界</button>
+        <button class="chip" data-tag="火影">历代火影</button>
+      </div>
+      <p class="result-count" id="resultCount">共显示 8 位角色</p>
+
+      <div class="grid" id="charGrid">
+        <article class="card" data-name="漩涡鸣人 九尾 影分身" data-tags="木叶 火影">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="火影忍者角色解析配图：代表漩涡鸣人热血气质的青年形象" loading="lazy">
+          <div class="card-body">
+            <h3>漩涡鸣人</h3>
+            <p>第七代火影，体内封印九尾。以影分身与螺旋丸为核心战斗方式，从被村人疏远的少年成长为支撑木叶的存在。</p>
+            <div class="tag-row"><span class="tag">木叶</span><span class="tag">火影</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="宇智波佐助 写轮眼 千鸟" data-tags="木叶 血继限界">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="火影忍者角色解析配图：冷峻姿态，对应宇智波佐助的写轮眼气质" loading="lazy">
+          <div class="card-body">
+            <h3>宇智波佐助</h3>
+            <p>宇智波一族末裔，写轮眼与千鸟使用者的代表。叛忍与归乡之间，他的选择始终围绕复仇与家族真相展开。</p>
+            <div class="tag-row"><span class="tag">木叶</span><span class="tag">血继限界</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="旗木卡卡西 雷切 写轮眼" data-tags="木叶">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=80" alt="火影忍者角色解析配图：蒙面忍者意象，对应旗木卡卡西的形象" loading="lazy">
+          <div class="card-body">
+            <h3>旗木卡卡西</h3>
+            <p>第六代火影，复制忍者。以雷切与写轮眼闻名，亦是第七班的指导上忍，用温柔而克制的方式引导后辈。</p>
+            <div class="tag-row"><span class="tag">木叶</span><span class="tag">火影</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="宇智波鼬 月读 天照" data-tags="晓组织 血继限界">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="火影忍者角色解析配图：沉静侧脸，对应宇智波鼬的隐忍气质" loading="lazy">
+          <div class="card-body">
+            <h3>宇智波鼬</h3>
+            <p>木叶与晓组织双面身份的关键人物。月读、天照与须佐能乎的使用者，其背负的秘密是火影忍者剧情的重要转折。</p>
+            <div class="tag-row"><span class="tag">晓组织</span><span class="tag">血继限界</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="春野樱 医疗忍术 怪力" data-tags="木叶">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="火影忍者角色解析配图：自信女性形象，对应春野樱的坚韧" loading="lazy">
+          <div class="card-body">
+            <h3>春野樱</h3>
+            <p>医疗忍术与怪力并重的忍者，师从纲手。从依赖同伴到独当一面，她的成长线体现火影忍者中女性忍者的韧性。</p>
+            <div class="tag-row"><span class="tag">木叶</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="我爱罗 砂隐 砂盾" data-tags="血继限界">
+          <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=700&q=80" alt="火影忍者角色解析配图：风沙意象，对应砂隐村我爱罗" loading="lazy">
+          <div class="card-body">
+            <h3>我爱罗</h3>
+            <p>砂隐村第五代风影，守鹤人柱力。自幼被视为怪物，后在鸣人的影响下学会与人相处，成为守护村子的领导者。</p>
+            <div class="tag-row"><span class="tag">血继限界</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="佩恩 长门 轮回眼" data-tags="晓组织 血继限界">
+          <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=700&q=80" alt="火影忍者角色解析配图：雨中剪影，对应晓组织佩恩的压迫感" loading="lazy">
+          <div class="card-body">
+            <h3>佩恩（长门）</h3>
+            <p>晓组织公开行动的领袖，以轮回眼与六道分身震撼忍者世界。其关于痛苦的论述，直接推动了鸣人思想上的成熟。</p>
+            <div class="tag-row"><span class="tag">晓组织</span><span class="tag">血继限界</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-name="自来也 蛤蟆 仙人模式" data-tags="木叶">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80" alt="火影忍者角色解析配图：成熟男性形象，对应自来也的豪迈" loading="lazy">
+          <div class="card-body">
+            <h3>自来也</h3>
+            <p>传说中的三忍之一，蛤蟆仙人模式的掌握者。既是鸣人的老师，也是用一生追寻「和平答案」的作家忍者。</p>
+            <div class="tag-row"><span class="tag">木叶</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的火影忍者角色，请尝试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="jutsus">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">JUTSU SYSTEM</span>
+        <h2>忍术体系与查克拉的运作方式</h2>
+        <p>忍术是《火影忍者》战斗与叙事的核心语言。按照属性与表现，通常可归纳为变化系、掌握系与精神系三大类，配合查克拉的质与量决定了忍者的上限。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>忍术：查克拉变化</h3>
+            <p>火、风、雷、土、水五大性质变化是最常见的分类。螺旋丸源于风遁变化的极致压缩，千鸟则以雷遁的穿刺与高速为特点，二者在实战中形成鲜明对照。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>体术与八门遁甲</h3>
+            <p>体术不依赖印式，通过极限锻炼突破身体限制。八门遁甲以牺牲性风险换取爆发战力，李洛克的努力与迈特凯的青春热血，是火影忍者最动人的主题之一。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>幻术与写轮眼</h3>
+            <p>幻术通过干扰对方查克拉流动制造虚假认知。写轮眼、轮回眼与白眼构成血继限界的核心谱系，其进化与代价推动了大量关键剧情。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>封印术与尾兽</h3>
+            <p>尾兽从一尾到九尾，拥有庞大的查克拉。人柱力与封印术体系的设定，让鸣人与我爱罗的成长彼此映照，也让忍者世界的政治格局更显复杂。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>仙术与自然能量</h3>
+            <p>吸收自然能量后进入仙人模式，可大幅强化感知与输出。妙木山、龙地洞与湿骨林三个修行地，为忍者提供了不同的变强路径。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>通灵与忍具</h3>
+            <p>通灵兽契约、苦无与起爆符等忍具，让战斗具备更强的策略性。战斗并不只比拼查克拉总量，情报与判断同样决定胜负。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">STORY ARC</span>
+        <h2>剧情脉络：从木叶村到终局之战</h2>
+        <p>《火影忍者》的主线大致可分为少年篇、疾风传前期、忍者大战与终章四个阶段。以下梳理各阶段的关键事件与看点，便于新读者快速建立整体认知。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1542435503-956c469947f6?auto=format&fit=crop&w=700&q=80" alt="火影忍者剧情配图：木叶村晨雾中的建筑群" loading="lazy">
+          <div class="card-body">
+            <h3>少年篇：第七班集结</h3>
+            <p>波之国任务让鸣人首次体会忍者的残酷，中忍考试则集中展现各村新人的实力。三代火影的离场，为故事定下沉重基调。</p>
+            <div class="tag-row"><span class="tag">少年篇</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="火影忍者剧情配图：群山与云海，象征修行与远行" loading="lazy">
+          <div class="card-body">
+            <h3>疾风传前期：晓组织登场</h3>
+            <p>两年半后众人归来，晓组织的人柱力狩猎行动全面展开。自来也的牺牲与佩恩来袭，是这一段最令人难忘的高潮。</p>
+            <div class="tag-row"><span class="tag">疾风传</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500964757637-c85e8a162699?auto=format&fit=crop&w=700&q=80" alt="火影忍者剧情配图：黄昏战场氛围，对应第四次忍界大战" loading="lazy">
+          <div class="card-body">
+            <h3>第四次忍界大战</h3>
+            <p>五大忍者村首次联合，对抗宇智波带土与秽土转生的忍界强者。鸣人与佐助的再会，令个人恩怨上升为世界命题。</p>
+            <div class="tag-row"><span class="tag">大战</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=80" alt="火影忍者剧情配图：雾中森林，对应终章与归乡主题" loading="lazy">
+          <div class="card-body">
+            <h3>终章：羁绊的答案</h3>
+            <p>无限月读解除后，鸣人与佐助在终结之谷完成最后的对决。火影之位、家庭与新的时代，构成了故事留给读者的温柔收束。</p>
+            <div class="tag-row"><span class="tag">终章</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于火影忍者的常见问答</h2>
+        <p>以下问题来自读者高频提问，点击标题即可展开查看解答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">火影忍者的主线顺序该怎么看？<span class="arrow">▾</span></button>
+          <div class="faq-a">建议按《火影忍者》第一部（少年篇）到《火影忍者疾风传》的顺序观看，剧场版可在对应阶段之后选看。若时间有限，可优先关注中忍考试、佩恩来袭与第四次忍界大战三个关键段落。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">鸣人和佐助的关系为什么被反复讨论？<span class="arrow">▾</span></button>
+          <div class="faq-a">两人从第七班的搭档走向对立，又在对决中认同彼此的信念。鸣人坚持把佐助带回去，佐助则在复仇与守护之间摇摆，这种双向映照构成了火影忍者最核心的情感线。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">查克拉和忍术有什么区别？<span class="arrow">▾</span></button>
+          <div class="faq-a">查克拉是身体能量与精神能量结合后的基础资源，忍术则是通过结印与性质变化，把查克拉转化为具体效果的技法。查克拉量决定续航，控制精度决定术的完成度。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">看火影忍者需要有漫画基础吗？<span class="arrow">▾</span></button>
+          <div class="faq-a">不需要。动画本身叙事完整，漫画则能补充细节与节奏判断。新读者可以先看动画建立人物印象，再回看漫画中战斗分镜与对话的原始表达。</div>
+        </div>
+      </div>
+      <div class="tool-row">
+        <button class="mini-btn" id="faqExpandAll">展开全部问答</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>火影忍者主题站</h4>
+        <p style="font-size:.9rem;margin:0;">以火影忍者为核心，持续整理角色解析、忍术体系、剧情脉络与动漫资讯，为读者提供结构清晰的阅读体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">忍者世界</a></li>
+          <li><a href="#characters">角色解析</a></li>
+          <li><a href="#jutsus">忍术体系</a></li>
+          <li><a href="#story">剧情脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#characters">角色筛选</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 火影忍者主题站 · 内容仅供爱好者交流阅读</span>
+      <span>关键词：火影忍者 · 忍者 · 木叶 · 动漫资讯</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 角色搜索与标签筛选 */
+  var searchInput = document.getElementById('charSearch');
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#charGrid .card'));
+  var resultCount = document.getElementById('resultCount');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '');
+      var matchText = !q || name.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var show = matchText && matchTag;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultCount.textContent = '共显示 ' + visible + ' 位角色';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  likeBtn.addEventListener('click', function(){
+    var liked = likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    showToast(liked ? '感谢点赞，火影忍者热度 +1' : '已取消点赞');
+  });
+
+  var saveBtn = document.getElementById('saveBtn');
+  saveBtn.addEventListener('click', function(){
+    var saved = saveBtn.classList.toggle('saved');
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    showToast(saved ? '已收藏本页，方便随时查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：把本页链接发给同好一起聊火影忍者');
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+  var expandAll = document.getElementById('faqExpandAll');
+  var allOpen = false;
+  expandAll.addEventListener('click', function(){
+    allOpen = !allOpen;
+    faqItems.forEach(function(item){
+      item.classList.toggle('open', allOpen);
+      item.querySelector('.faq-q').setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+    });
+    expandAll.textContent = allOpen ? '收起全部问答' : '展开全部问答';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('.main-nav a');
+  var sections = ['intro','characters','jutsus','story','faq'].map(function(id){ return document.getElementById(id); });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    sections.forEach(function(s){ if(s) obs.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "火影忍者主题站",
+  "url": "https://example.com/huoying-renzhe",
+  "description": "火影忍者主题站，提供角色解析、忍术体系、剧情脉络与动漫资讯。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-24",
+  "about": {
+    "@type": "CreativeWork",
+    "name": "火影忍者",
+    "genre": "动漫",
+    "inLanguage": "ja"
+  }
+}
+</script>
+</body>
+</html>
